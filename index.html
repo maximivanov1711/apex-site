@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#000000" />
+  <title>APEX — Агентство ИИ-автоматизаии</title>
+  <meta name="description"
+    content="Агентство ИИ-автоматизаии для бизнеса: интеллектуальные агенты, интеграии и безопасные алгоритмы." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="page">
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="#" class="brand" aria-label="APEX — на главную">APEX</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__bg" aria-hidden="true">
+          <img src="media/hero_bg.png" alt="" class="hero__bg-img" fetchpriority="high" decoding="async" />
+        </div>
+
+        <div class="hero__content">
+          <h1 id="hero-title" class="hero__title">
+            <span class="text-glow">Автоматизаии</span> для<br />
+            вашего бизнеса
+          </h1>
+
+          <p class="hero__subtitle">
+            СЛОГАН<br />
+          </p>
+
+          <div class="hero__cta-wrap">
+            <a href="#consultation" class="btn-pill btn-pill--lg">
+              <span>Бесплатная консультация</span>
+              <svg class="btn-pill__arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3.333 8h9.334M8.667 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="stats" class="stats" aria-labelledby="stats-title">
+        <div class="stats__inner">
+          <header class="stats__header">
+            <h2 id="stats-title" class="stats__title">
+              <span class="text-glow">Реальные</span> данные лидирующих компаний
+            </h2>
+            <p class="stats__subtitle">
+              Исследования подтверждают: внедрение ИИ стало стандартом повышения эффективности бизнеса
+            </p>
+          </header>
+
+          <div class="stats__rows">
+            <!-- Row 1: McKinsey -->
+            <article class="stat-row">
+              <div class="stat-row__visual" aria-hidden="true">
+                <div class="infographic-bars">
+                  <div class="infographic-bar-item">
+                    <span class="infographic-bar-label">Внедрили</span>
+                    <div class="infographic-track">
+                      <div class="infographic-fill infographic-fill--glow" style="width: 89%"></div>
+                    </div>
+                    <span class="infographic-bar-val">89%</span>
+                  </div>
+                  <div class="infographic-bar-item">
+                    <span class="infographic-bar-label">Масштабировали</span>
+                    <div class="infographic-track">
+                      <div class="infographic-fill infographic-fill--bright" style="width: 44%"></div>
+                    </div>
+                    <span class="infographic-bar-val">44%</span>
+                  </div>
+                </div>
+              </div>
+              <div class="stat-row__body">
+                <span class="stat-row__source">
+                  <img src="media/mckinsey_logo.png" alt="" class="stat-row__source-logo" width="20" height="20"
+                    loading="lazy" decoding="async" />
+                  <span>McKinsey (крупнейшее консалтинговое агентство в мире)</span>
+                </span>
+                <p class="stat-row__text">
+                  89% компаний в мире используют ИИ минимум в одной бизнес-функии, а 44% масштабировали его на уровне
+                  всего бизнеса.
+                </p>
+              </div>
+            </article>
+
+            <!-- Row 2: Яндекс -->
+            <article class="stat-row">
+              <div class="stat-row__visual" aria-hidden="true">
+                <div class="infographic-rings">
+                  <div class="infographic-ring-item">
+                    <div class="infographic-ring">
+                      <svg class="infographic-ring__svg" viewBox="0 0 88 88">
+                        <circle class="infographic-ring__track" cx="44" cy="44" r="36" />
+                        <circle class="infographic-ring__progress infographic-ring__progress--bright" cx="44" cy="44"
+                          r="36" stroke-dasharray="226.2" stroke-dashoffset="187.7" />
+                      </svg>
+                      <span class="infographic-ring__value infographic-ring__value--sm">13–17%</span>
+                    </div>
+                    <span class="infographic-ring__label">ИИ-бюджет</span>
+                  </div>
+                  <div class="infographic-ring-item">
+                    <div class="infographic-ring">
+                      <svg class="infographic-ring__svg" viewBox="0 0 88 88">
+                        <circle class="infographic-ring__track" cx="44" cy="44" r="36" />
+                        <circle class="infographic-ring__progress" cx="44" cy="44" r="36" stroke-dasharray="226.2"
+                          stroke-dashoffset="49.8" />
+                      </svg>
+                      <span class="infographic-ring__value">78%</span>
+                    </div>
+                    <span class="infographic-ring__label">Видят выгоду</span>
+                  </div>
+                </div>
+              </div>
+              <div class="stat-row__body">
+                <span class="stat-row__source">
+                  <img src="media/yandex_logo.png" alt="" class="stat-row__source-logo" width="20" height="20"
+                    loading="lazy" decoding="async" />
+                  <span>Яндекс</span>
+                </span>
+                <p class="stat-row__text">
+                  На интеграцию ИИ уходит 13–17% годового IT-бюджета компаний, при этом 78% компаний уже видят измеримую
+                  финансовую выгоду.
+                </p>
+              </div>
+            </article>
+
+            <!-- Row 3: Сбер -->
+            <article class="stat-row">
+              <div class="stat-row__visual" aria-hidden="true">
+                <div class="infographic-vcharts">
+                  <div class="infographic-vchart">
+                    <span class="infographic-vchart__val">34%</span>
+                    <div class="infographic-vchart__track">
+                      <div class="infographic-fill infographic-fill--glow" style="height: 34%"></div>
+                    </div>
+                    <span class="infographic-vchart__label">Экономия 1-10 млн.</span>
+                  </div>
+                  <div class="infographic-vchart">
+                    <span class="infographic-vchart__val">30%</span>
+                    <div class="infographic-vchart__track">
+                      <div class="infographic-fill infographic-fill--bright" style="height: 30%"></div>
+                    </div>
+                    <span class="infographic-vchart__label">Выручка 1-10 млн.</span>
+                  </div>
+                </div>
+              </div>
+              <div class="stat-row__body">
+                <span class="stat-row__source">
+                  <img src="media/sber_logo.png" alt="" class="stat-row__source-logo" width="20" height="20"
+                    loading="lazy" decoding="async" />
+                  <span>Сбер</span>
+                </span>
+                <p class="stat-row__text">
+                  После внедрения ИИ 34% компаний ежегодно экономят 1-10 млн. и 30% зафиксировали прирост выручки на
+                  1-10 млн.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="stats__stack" aria-hidden="true">
+            <div class="stats__stack-layer stats__stack-layer--1"></div>
+            <div class="stats__stack-layer stats__stack-layer--2"></div>
+          </div>
+
+          <p class="stats__caption">
+            И таких результатов становится больше с каждым днем...
+          </p>
+        </div>
+      </section>
+
+      <section id="services" class="services" aria-labelledby="services-title">
+        <div class="services__inner">
+          <header class="services__header">
+            <h2 id="services-title" class="services__title">Наши <span class="text-glow">услуги</span></h2>
+          </header>
+
+          <div class="services__grid">
+            <article class="service-card">
+              <div class="service-card__media" aria-hidden="true">
+                <img src="media/phone_icon.jpg" alt="" class="service-card__img" loading="lazy" decoding="async" />
+              </div>
+              <div class="service-card__body">
+                <h3 class="service-card__title">Голосовой ИИ-агент (входящие/исходящие звонки)</h3>
+                <p class="service-card__desc">
+                  Позволяет круглосуточно отвечать на запросы пациентов, записывать или перенаправлять их,
+                  снимая нагрузку с регистратуры.
+                </p>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div class="service-card__media" aria-hidden="true">
+                <img src="media/text_message_icon.jpg" alt="" class="service-card__img" loading="lazy"
+                  decoding="async" />
+              </div>
+              <div class="service-card__body">
+                <h3 class="service-card__title">ИИ-агент для мессенджеров и сайта (чат-боты)</h3>
+                <p class="service-card__desc">
+                  Без ручного обзвона подтверждается примерно 60% записей пациентов. Консультация в чате и ответ на
+                  типовые вопросы.
+                </p>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div class="service-card__media" aria-hidden="true">
+                <img src="media/gear_icon.jpg" alt="" class="service-card__img" loading="lazy" decoding="async" />
+              </div>
+              <div class="service-card__body">
+                <h3 class="service-card__title">ИИ-автоматизации (связывание платформ)</h3>
+                <p class="service-card__desc">
+                  Многие решения объединены: CRM-системы для клиник теперь включают онлайн-запись, сайты-визитки и
+                  интеграии.
+                </p>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div class="service-card__media" aria-hidden="true">
+                <img src="media/tools_icon.jpg" alt="" class="service-card__img" loading="lazy" decoding="async" />
+              </div>
+              <div class="service-card__body">
+                <h3 class="service-card__title">Внутренние ИИ-инструменты</h3>
+                <p class="service-card__desc">
+                  Процент неявок снижается на 15%. Это освобождает администраторов от обзвона забывчивых и позволяет
+                  вернуть ранее потерянные приёмы.
+                </p>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div class="service-card__media" aria-hidden="true">
+                <img src="media/chart_icon.jpg" alt="" class="service-card__img" loading="lazy" decoding="async" />
+              </div>
+              <div class="service-card__body">
+                <h3 class="service-card__title">ИИ-аналитика звонков и чатов</h3>
+                <p class="service-card__desc">
+                  ИИ-анализ упрощает контроль качества обслуживания и позволяет руководству видеть «скрытые» проблемы.
+                </p>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div class="service-card__media" aria-hidden="true">
+                <img src="media/website_icon.jpg" alt="" class="service-card__img" loading="lazy" decoding="async" />
+              </div>
+              <div class="service-card__body">
+                <h3 class="service-card__title">Обновление или создание сайта</h3>
+                <p class="service-card__desc">
+                  Редизайн позволяет освежить взгляд на компанию и увеличить отклик с сайта.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="consultation" class="consultation" aria-labelledby="consultation-title">
+        <div class="consultation__inner">
+          <header class="consultation__header">
+            <h2 id="consultation-title" class="consultation__title"><span class="text-glow">Бесплатная</span>
+              консультация</h2>
+          </header>
+
+          <div class="consultation-card">
+            <form id="consultation-form" class="consultation-form" novalidate>
+              <div class="form-field">
+                <label for="consultation-phone" class="form-label">Номер телефона</label>
+                <input id="consultation-phone" name="phone" type="tel" class="form-control" autocomplete="tel"
+                  inputmode="tel" placeholder="+7 (999) 123-45-67" aria-describedby="phone-error" required />
+                <span class="form-error" id="phone-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="consultation-email" class="form-label">Почта</label>
+                <input id="consultation-email" name="email" type="email" class="form-control" autocomplete="email"
+                  inputmode="email" placeholder="name@company.com" aria-describedby="email-error" required />
+                <span class="form-error" id="email-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="consultation-task" class="form-label">
+                  Описание задачи <span class="form-optional">(необязательно)</span>
+                </label>
+                <textarea id="consultation-task" name="task" class="form-control form-control--textarea" rows="4"
+                  placeholder="Расскажите о вашей задаче, это поможет нам лучше подготовиться к консультаии."></textarea>
+              </div>
+
+              <button type="submit" class="btn-pill btn-pill--lg btn-pill--full consultation-form__submit">
+                <span>Записаться</span>
+                <svg class="btn-pill__arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3.333 8h9.334M8.667 4l4 4-4 4" stroke="currentColor" stroke-width="1.6"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+
+              <div class="form-status" id="consultation-status" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+
+</html>
