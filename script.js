@@ -138,7 +138,7 @@ revilines-telegram-proxy.maxim-ivanov1711.workers.dev/bot${TELEGRAM_BOT_TOKEN}/s
       return "Введите почту";
     }
     if (emailInput.validity.typeMismatch || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) {
-      return "Введите корректный адрес почты";
+      return "Введите корректный адрес электронной почты";
     }
     return "";
   };
