@@ -276,8 +276,9 @@ ul {
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: flex-start;
-  padding: clamp(104px, 14vh, 148px) 0 0;
+  justify-content: center;
+  gap: clamp(28px, 5vh, 48px);
+  padding: clamp(88px, 12vh, 128px) 0 clamp(32px, 6vh, 56px);
   background-color: var(--bg);
   overflow: hidden;
   isolation: isolate;
@@ -287,8 +288,8 @@ ul {
 .hero__bg {
   position: relative;
   order: 2;
-  width: 100%;
-  margin-top: auto;
+  width: 114%;
+  margin-top: 0;
   z-index: -1;
   pointer-events: none;
   background-color: var(--bg);
@@ -401,6 +402,7 @@ ul {
   grid-template-columns: 1fr;
   gap: 20px;
   align-items: center;
+  align-content: center;
   padding: 24px 22px;
   border-radius: 20px;
   background-color: rgba(18, 18, 22, 0.56);
@@ -451,17 +453,27 @@ ul {
 }
 
 .stat-row__visual {
+  order: 2;
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
 .stat-row__body {
-  align-self: start;
+  align-self: center;
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
+  align-items: center;
+  text-align: center;
   gap: 8px;
+}
+
+.stat-row__source-row {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
 }
 
 .stat-row__source {
@@ -476,6 +488,25 @@ ul {
   color: var(--text-primary);
   background-color: rgba(255, 255, 255, 0.06);
   border: 1px solid var(--border-subtle);
+}
+
+.stat-row__source-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  transition: color 0.2s ease;
+}
+
+.stat-row__source-link:hover,
+.stat-row__source-link:focus-visible {
+  color: var(--text-primary);
+}
+
+.stat-row__source-link-icon {
+  flex-shrink: 0;
 }
 
 .stat-row__source-logo {
@@ -952,6 +983,10 @@ ul {
 
 /* Tablet & Desktop */
 @media (min-width: 640px) {
+  .hero__bg {
+    width: 100%;
+  }
+
   .hero__subtitle br {
     display: initial;
   }
@@ -960,6 +995,16 @@ ul {
     grid-template-columns: 260px 1fr;
     gap: 32px;
     padding: 28px 32px;
+  }
+
+  .stat-row__visual {
+    order: 0;
+  }
+
+  .stat-row__body {
+    align-self: start;
+    align-items: flex-start;
+    text-align: left;
   }
 
   .services__grid {
@@ -983,7 +1028,13 @@ ul {
   }
 
   .hero {
-    padding-top: clamp(112px, 14vh, 152px);
+    justify-content: flex-start;
+    gap: 0;
+    padding: clamp(112px, 14vh, 152px) 0 0;
+  }
+
+  .hero__bg {
+    margin-top: auto;
   }
 
   .hero__content {
